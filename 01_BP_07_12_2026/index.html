@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Unbounded:wght@200..900&display=swap"
+      rel="stylesheet"
+    />
+	<link rel="stylesheet" href="css/style.css" />
+	<link rel="stylesheet" href="css/tablet.css" />
+	<link rel="stylesheet" href="css/mobile.css" />
+	<link rel="stylesheet" href="css/desktop.css">
+    <title>Document</title>
+  </head>
+
+  <body>
+    <div class="container">
+      <header class="header">
+        
+        <img src="img/logo.png" class="header_photo" alt="" />
+        <input type="checkbox" id="burger">
+        <label for="burger" class="burger_icon">
+          <img src="img/gam.png" alt="" class="burger_menu">
+          <img src="img/cross.png" alt="" class="burger_close">
+        </label>
+        <nav class="header_link">
+          <ul class="link_list">
+            <li class="">
+              <a href="#about" class="li_link">Про нас</a>
+            </li>
+            <li class="">
+              <a href="#gallery" class="li_link">Роботи</a>
+            </li>
+            <li class="">
+              <a href="#price" class="li_link">Прайс</a>
+            </li>
+            <li class="">
+              <a href="#team" class="li_link">Команда</a>
+            </li>
+            <li class="">
+              <a href="#form" class="li_link">Запис</a>
+            </li>
+            <li class="">
+              <a href="#contact" class="li_link">Контакти</a>
+            </li>
+          </ul>
+        </nav>
+      </header>
+      <main class="main">
+        <section class="hero" id="about">
+          <h1 class="hero_title">Beauty for Princess</h1>
+          <p class="hero_text">
+            Це твій особливий б’юті-простір у самому серці Івано-Франківська,
+            створений для того, щоб ти могла сповільнитися, видихнути та
+            присвятити час виключно собі.
+          </p>
+        </section>
+        <section class="gallery" id="gallery">
+          <h2 class="gallery_headline">Наші роботи</h2>
+          <div class="gallery_div">
+            <article class="gallery_container">
+              <div class="gallery_box">
+                <img src="img/hair.png" alt="Недбалий високий пучок" class="gallery_photo"/>
+                <a href="#booking" class="link_gallery">Хочу так само</a>
+              </div>
+              <h3 class="gallery_title">Зачіска • Недбалий високий пучок</h3>
+            </article>
+
+            <article class="gallery_container">
+              <div class="gallery_box">
+                <img
+                  src="img/free.jpg"
+                  alt="Холодний блонд та об'ємні локони"
+                />
+                <a href="#booking" class="link_gallery">Хочу так само</a>
+              </div>
+              <h3 class="gallery_title">Зачіска • Блонд</h3>
+            </article>
+
+            <article class="gallery_container">
+              <div class="gallery_box">
+                <img src="img/white.png" alt="Педікюр • Ніжно-перламутровий" />
+                <a href="#booking" class="link_gallery">Хочу так само</a>
+              </div>
+              <h3 class="gallery_title">Педікюр • Ніжно-перламутровий</h3>
+            </article>
+
+            <article class="gallery_container">
+              <div class="gallery_box">
+                <img src="img/blue.png" alt="Педікюр • Кобальтовий колір" />
+                <a href="#booking" class="link_gallery">Хочу так само</a>
+              </div>
+              <h3 class="gallery_title">Педікюр • Кобальтовий колір</h3>
+            </article>
+
+            <article class="gallery_container">
+              <div class="gallery_box">
+                <img src="img/nailw.png" alt="Манікюр • Оленячий стиль" />
+                <a href="#booking" class="link_gallery">Хочу так само</a>
+              </div>
+              <h3 class="gallery_title">Манікюр • Оленячий стиль</h3>
+            </article>
+
+            <article class="gallery_container">
+              <div class="gallery_box">
+                <img src="img/red.png" alt="Манікюр • Бордовий колір" />
+                <a href="#booking" class="link_gallery">Хочу так само</a>
+              </div>
+              <h3 class="gallery_title">Манікюр • Бордовий колір</h3>
+            </article>
+
+            <article class="gallery_container">
+              <div class="gallery_box">
+                <img src="img/sad.jpg" alt="Макіяж • Cleangirl" />
+                <a href="#booking" class="link_gallery">Хочу так само</a>
+              </div>
+              <h3 class="gallery_title">Макіяж • Cleangirl</h3>
+            </article>
+
+            <article class="gallery_container">
+              <div class="gallery_box">
+                <img src="img/fun.jpg" alt="Макіяж • Catstyle" />
+                <a href="#booking" class="link_gallery">Хочу так само</a>
+              </div>
+              <h3 class="gallery_title">Макіяж • Catstyle</h3>
+            </article>
+
+            <article class="gallery_container">
+              <div class="gallery_box">
+                <img src="img/clear.jpg" alt="Ламінування вій" />
+                <a href="#booking" class="link_gallery">Хочу так само</a>
+              </div>
+              <h3 class="gallery_title">Ламінування вій</h3>
+            </article>
+
+            <article class="gallery_container">
+              <div class="gallery_box">
+                <img src="img/hel.jpg" alt="Ламінування вій" />
+                <a href="#booking" class="link_gallery">Хочу так само</a>
+              </div>
+              <h3 class="gallery_title">Ламінування вій</h3>
+            </article>
+          </div>
+        </section>
+        <section class="price" id="price">
+          <div class="price_card">
+            <h2 class="price_title">ПРАЙС-ЛИСТ</h2>
+            <ul class="price_list">
+              <li class="list_li">
+                <span class="service_name">SPA-педикюр</span>
+                <span class="service_price">850₴</span>
+              </li>
+              <li class="list_li">
+                <span class="service_name">Ламінування вій</span>
+                <span class="service_price">700₴</span>
+              </li>
+              <li class="list_li">
+                <span class="service_name">Нарощення вій </span>
+                <span class="service_price">950₴</span>
+              </li>
+              <li class="list_li">
+                <span class="service_name">Оформлення брів</span>
+                <span class="service_price">500₴</span>
+              </li>
+              <li class="list_li">
+                <span class="service_name">Макіяж</span>
+                <span class="service_price">1200₴</span>
+              </li>
+            </ul>
+          </div>
+        </section>
+        <section class="team" id="team">
+          <div class="team_header">
+            <h2 class="team_title">Наша команда</h2>
+          </div>
+
+          <div class="team_list">
+            <article class="team_card">
+              <div class="team_photo">
+                <img
+                  src="img/vica.webp"
+                  alt="Аліна Ковальчук"
+                  class="team_img"
+                />
+                <span class="team_badge">Досвід 5 років</span>
+              </div>
+              <div class="team_body">
+                <h3 class="team_name">Аліна Ковальчук</h3>
+                <p class="team_job">Майстер з нарощення та ламінування вій</p>
+                <p class="team_text">
+                  Підбирає вигин і довжину індивідуально під розріз очей, працює
+                  акуратно та без склейок.
+                </p>
+                <button type="button" class="team_btn"> Записатись </button>
+              </div>
+            </article>
+
+            <article class="team_card">
+              <div class="team_photo">
+                <img src="img/irina.jfif" alt="Вікторія Мельник" class="team_img" />
+                <span class="team_badge">Досвід 4 роки</span>
+              </div>
+              <div class="team_body">
+                <h3 class="team_name">Вікторія Мельник</h3>
+                <p class="team_job">Майстер манікюру та педікюру</p>
+                <p class="team_text">
+                  Робить чистий комбінований манікюр, укріплення, ідеальний
+                  френч та естетичний педікюр.
+                </p>
+                <button type="button" class="team_btn">Записатись</button>
+              </div>
+            </article>
+
+            <article class="team_card">
+              <div class="team_photo">
+                <img src="img/masha.jpg" alt="Софія Бойко" class="team_img" />
+                <span class="team_badge">Досвід 6 років</span>
+              </div>
+              <div class="team_body">
+                <h3 class="team_name">Софія Бойко</h3>
+                <p class="team_job">Візажист та стиліст зачісок</p>
+                <p class="team_text">
+                  Створює стійкий денний і вечірній макіяж, об'ємні локони та
+                  весільні зачіски.
+                </p>
+                <button
+                  type="button"
+                  class="team_btn"
+                >
+                  Записатись
+                </button>
+              </div>
+            </article>
+          </div>
+        </section>
+        <section class="form" id="form">
+          <form action="/api/v1/feedback" class="sect_form" method="POST">
+            <label for="author" class="form_label">Введіть ім'я:</label>
+            <input
+              id="author"
+              name="user_name"
+              type="text"
+              class="form_input"
+              placeholder="Ваше ім'я"
+              required
+            />
+            <label for="link" class="form_label">Введіть email:</label>
+            <input
+              id="link"
+              name="user_email"
+              type="email"
+              class="form_input"
+              placeholder="Ваш email"
+              required
+            />
+            <label for="service" class="form_label">Оберіть послугу:</label>
+            <select name="service" id="service" class="form_select" required>
+              <option value="" disabled selected>Оберіть послугу</option>
+              <option value="lashes">Нарощення та ламінування вій</option>
+              <option value="nails">Манікюр та педікюр</option>
+              <option value="makeup">Макіяж</option>
+              <option value="hair">Зачіски та укладки</option>
+              <option value="brows">Корекція та фарбування брів</option>
+            </select>
+            <label for="area" class="form_label">Повідомлення:</label>
+            <textarea
+              id="area"
+              name="adding"
+              rows="4"
+              class="form_textarea"
+              placeholder="Щось добавити..."
+            ></textarea>
+            <div class="box_em">
+              <label for="chio" class="choice_label">Відповісти на Email</label>
+              <input type="radio" name="choice" id="chio" class="form_check" />
+            </div>
+            <div class="box_em">
+              <label for="chao" class="choice_label"
+                >Зателефонувати +380997304002</label
+              >
+              <input type="radio" name="choice" id="chao" class="form_check" />
+            </div>
+            <div class="global">
+              <label for="terms" class="choice_label"
+                >Я погоджуюсь на обробку персональних даних</label
+              >
+              <input
+                type="checkbox"
+                id="terms"
+                name="terms"
+                class="form_check"
+                required
+              />
+            </div>
+            <button type="submit" class="form_btn">
+              Надіслати повідомлення
+            </button>
+          </form>
+        </section>
+      </main>
+      <footer class="footer" id="contact">
+        <div class="footer_wrap">
+          <article class="footer_box">
+            <img
+              src="img/logo.png"
+              alt="Beauty for Princess"
+              class="footer_logo"
+            />
+            <p class="footer_text">
+              Б’юті-простір у центрі Івано-Франківська. Місце, де можна
+              відпочити та подбати про себе.
+            </p>
+          </article>
+          <nav class="footer_box" aria-label="Меню">
+            <h4 class="footer_title">Меню</h4>
+            <ul class="footer_list">
+              <li><a href="#about">Про нас</a></li>
+              <li><a href="#gallery">Роботи</a></li>
+              <li><a href="#price">Прайс</a></li>
+              <li><a href="#team">Команда</a></li>
+              <li><a href="#form">Запис</a></li>
+            </ul>
+          </nav>
+
+          <div class="footer_box">
+            <h4 class="footer_title">Контакти</h4>
+            <ul class="footer_list">
+              <li>м. Івано-Франківськ, вул. Незалежності, 15</li>
+              <li>Щодня: 09:00 – 20:00</li>
+              <li><a href="tel:+380991234567">+38 (099) 123-45-67</a></li>
+              <li>
+                <a href="https://instagram.com" rel="noopener noreferrer"
+                  >@beauty_for_princess_if</a
+                >
+              </li>
+            </ul>
+            <button class="footer_button">Записатись онлайн</button>
+          </div>
+        </div>
+
+        <p class="footer_text copy">
+          © 2026 Beauty for Princess. Івано-Франківськ
+        </p>
+      </footer>
+    </div>
+  </body>
+</html>
